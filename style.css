@@ -26,17 +26,17 @@ h1, h2 {
     margin-right: 10px;
     cursor: pointer;
     font-size: 16px;
-    color: #3159a9;
+    color: #9388ac;
     border-bottom: 2px solid transparent;
 }
 
 .nav-tabs button.active {
-    border-bottom: 2px solid #3159a9;
+    border-bottom: 2px solid #9388ac;
     font-weight: bold;
 }
 
 .nav-tabs button:hover {
-    background-color: #f0f4ff;
+    background-color: #f4f0ff;
 }
 
 /* Tab content */
@@ -50,7 +50,7 @@ h1, h2 {
 
 /* Navigation bar styling */
 .nav {
-    background-color: #f5f5f5ad;
+    background-color: #dff0ea;
     padding: 10px 0;
     text-align: left;
     margin-bottom: 40px;
@@ -60,7 +60,7 @@ h1, h2 {
 }
 
 .nav a {
-    color: #3159a9;; /* White text for contrast */
+    color: #9388ac;; /* White text for contrast */
     text-decoration: none;
     padding: 10px 20px;
     margin: 0 5px;
