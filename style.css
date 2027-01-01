@@ -26,12 +26,12 @@ h1, h2 {
     margin-right: 10px;
     cursor: pointer;
     font-size: 16px;
-    color: #9388ac;
+    color: #262e56;
     border-bottom: 2px solid transparent;
 }
 
 .nav-tabs button.active {
-    border-bottom: 2px solid #9388ac;
+    border-bottom: 2px solid #262e56;
     font-weight: bold;
 }
 
@@ -60,7 +60,7 @@ h1, h2 {
 }
 
 .nav a {
-    color: #9388ac;; /* White text for contrast */
+    color: #262e56;; /* White text for contrast */
     text-decoration: none;
     padding: 10px 20px;
     margin: 0 5px;
